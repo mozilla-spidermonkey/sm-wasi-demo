@@ -32,7 +32,7 @@ class TaskCluster:
 
 def run():
     job_name = "spidermonkey-sm-linux64-wasi/opt"
-    branches = ["mozilla-central", "mozilla-beta", "mozilla-release", "mozilla-esr140"]
+    branches = ["mozilla-central", "mozilla-beta", "mozilla-release", "mozilla-esr153"]
 
     data = []
     for branch in branches:
