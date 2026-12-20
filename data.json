@@ -1,9 +1,9 @@
 [
  {
   "branch": "mozilla-central",
-  "url": "https://firefoxci.taskcluster-artifacts.net/Cevy3Z4cQ3ekf712m_vPqQ/0/public/build/js.wasm",
-  "buildid": "20261219085230",
-  "rev": "ac8fd43fe1a87308d30ba1faab5f6a2c3cb33f68"
+  "url": "https://firefoxci.taskcluster-artifacts.net/IbMqoQ9PRHypkwQ_9D__9A/0/public/build/js.wasm",
+  "buildid": "20261220094423",
+  "rev": "cc211618aae8cff355e1eb9b47cf6e525e508545"
  },
  {
   "branch": "mozilla-beta",
