@@ -1,15 +1,15 @@
 [
  {
   "branch": "mozilla-central",
-  "url": "https://firefoxci.taskcluster-artifacts.net/IbMqoQ9PRHypkwQ_9D__9A/0/public/build/js.wasm",
-  "buildid": "20261220094423",
-  "rev": "cc211618aae8cff355e1eb9b47cf6e525e508545"
+  "url": "https://firefoxci.taskcluster-artifacts.net/YxqsiAChR7e0hbbrsMaerQ/0/public/build/js.wasm",
+  "buildid": "20261221095020",
+  "rev": "b105ec6a202956c7c48db0248bb33b7ded670fc1"
  },
  {
   "branch": "mozilla-beta",
-  "url": "https://firefoxci.taskcluster-artifacts.net/CR2T1tYxQZODuh_ztvb4ZA/0/public/build/js.wasm",
-  "buildid": "20261218150227",
-  "rev": "6453c6b9448801506e7d296829782ef5cbfcee39"
+  "url": "https://firefoxci.taskcluster-artifacts.net/emTBbyiOTQ6tCK4PiruFaA/0/public/build/js.wasm",
+  "buildid": "20261221001431",
+  "rev": "e806fa2cf5328a63577619fb744a468dd359914f"
  },
  {
   "branch": "mozilla-release",
